@@ -6,7 +6,7 @@ specifiers:
   '@fortawesome/free-solid-svg-icons': 6.2.0
   '@fortawesome/react-fontawesome': 0.2.0
   '@mdx-js/loader': 2.1.5
-  '@next/mdx': 12.3.1
+  '@next/mdx': 12.3.7
   '@testing-library/jest-dom': 5.16.5
   '@testing-library/react': 13.4.0
   '@textlint-ja/textlint-rule-no-insert-dropping-sa': 2.0.1
@@ -62,7 +62,7 @@ dependencies:
   '@fortawesome/free-solid-svg-icons': 6.2.0
   '@fortawesome/react-fontawesome': 0.2.0_6j2wdqxompc6mcokhxkpep2gqu
   '@mdx-js/loader': 2.1.5_webpack@5.74.0
-  '@next/mdx': 12.3.1_5ubengro3mr4ehq4wjt7bymshu
+  '@next/mdx': 12.3.7_5ubengro3mr4ehq4wjt7bymshu
   framer-motion: 7.5.3_biqbaboplfbrettd7655fr4n2y
   image-size: 1.0.2
   license-checker: 25.0.1
@@ -990,8 +990,8 @@ packages:
       glob: 7.1.7
     dev: true
 
-  /@next/mdx/12.3.1_5ubengro3mr4ehq4wjt7bymshu:
-    resolution: {integrity: sha512-b7G3CsAwyD/8Eo6uDjCCqNwEi68LTyo/JYPC0N2Yu3yl/iveMDCi03ME+9JsnFPr3DcjmGSKc1ioiYM4dJUkTg==}
+  /@next/mdx/12.3.7_5ubengro3mr4ehq4wjt7bymshu:
+    resolution: {integrity: sha512-8H8pBw7+2wcmQC2TivZ8q5+76SZg1braJSpdcSEgUzg2aDKhxXvnjIGhN2slQpG9E3ds9WgwB60KnVbflLSi8w==}
     peerDependencies:
       '@mdx-js/loader': '>=0.15.0'
       '@mdx-js/react': '*'
@@ -2928,6 +2928,7 @@ packages:
 
   /acorn-import-assertions/1.8.0_acorn@8.8.0:
     resolution: {integrity: sha512-m7VZ3jwz4eK6A4Vtt8Ew1/mNbP24u0FhdyfA7fSvnJR6LMdfOYnmuIrrJAgrYfYJ10F/otaHTtrtrtmHdMNzEw==}
+    deprecated: package has been renamed to acorn-import-attributes
     peerDependencies:
       acorn: ^8
     dependencies:
